@@ -100,19 +100,19 @@ function changerest4() {
 // non complex onclick fuctions
 function southAfrica1() {
   document.getElementById("imageswap").src = "images/apartheidFlag.png";
-  document.getElementById("textchange").innerHTML = "New Info Here";
+  document.getElementById("textchange").innerHTML = "It started during colonization, when the British and Dutch would round up and keep the native African tribes on reservations, leading to the early roots of South African apartheid. Later, in 1990, a series of laws came into effect separating the white population and the black population in everything, from where they lived to daily life, even having to separate economies.";
 }
 function southAfrica2() {
   document.getElementById("imageswap").src = "images/Apartheid.jpg";
-  document.getElementById("textchange").innerHTML = "Lasting Impacts";
+  document.getElementById("textchange").innerHTML = "It left a deep divide in wealth, and huge parts of the country are now disproportionately impoverished compared to the more white areas of the nation. The top  10% of the nation hold over 80% of the money. Many families are also in a state of perpetual poverty due to the lack of access to property, good education, and well-paying jobs.";
 }
 function southAfrica3() {
   document.getElementById("imageswap").src = "images/choking_child.jpg";
-  document.getElementById("textchange").innerHTML = "Key Events";
+  document.getElementById("textchange").innerHTML = "In 1967, student-led protests against a newly implemented policy that all classes had to be taught in Afrikaans, considered the language of the ruling white at the time, fueled violent political crackdowns and international sanctions on South Africa.";
 }
 function southAfricaNelson() {
   document.getElementById("imageswap").src = "images/Nelson_mandela.jpg";
-  document.getElementById("textchange").innerHTML = "Tad bit about mandela";
+  document.getElementById("textchange").innerHTML = "A  deeply controversial figure, considered a terrorist by some, Nelson Mandela first started with peaceful protest, organizing marches, protests, and civil disobedience; he tried to find a way to peacefully resist. But when police killed sixty-nine unarmed demonstrators, Mandela decided that it was enough, and he began helping lead a resistance movement and sabotage key infrastructure. When he was arrested in 1962 and was sentenced to life, he spent seventy-two years in prison before he was released in 1989, and in 1990 he helped lead negotiations with the transition government, negotiating better rights for black South Africans.";
 }
 function britishFlag() {
   document.getElementById("imageswap").src = "images/British_flag.png";
